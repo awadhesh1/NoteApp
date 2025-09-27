@@ -78,12 +78,12 @@ struct HomeView: View {
                 }
                 .tag(1)
             
-            Text("Profile Tab")
-                .tabItem {
-                    Image(systemName: "person.fill")
-                    Text("Profile")
-                }
-                .tag(2)
+            ProfileView()
+                           .tabItem {
+                               Image(systemName: "person.fill")
+                               Text("Profile")
+                           }
+                           .tag(2)
         }
         .navigationBarBackButtonHidden(true)
     }
@@ -151,29 +151,7 @@ struct HomeView: View {
                 
                 // Replace your current HStack for days with this:
 
-//                ScrollView(.horizontal, showsIndicators: false) {
-//                    HStack(spacing: 14) {
-//                        ForEach(days.indices, id: \.self) { i in
-//                            VStack {
-//                                Text(days[i].0)
-//                                    .font(.headline)
-//                                    .fontWeight(.bold)
-//                                Text(days[i].1)
-//                                    .font(.caption)
-//                            }
-//                            .frame(minWidth: 56)
-//                            .foregroundColor(selectedDay == i ? .white : .black)
-//                            .padding(.vertical, 14)
-//                            .padding(.horizontal, 10)
-//                            .background(selectedDay == i ? Color.purple : Color(.systemGray6))
-//                            .cornerRadius(13)
-//                            .onTapGesture { selectedDay = i }
-//                        }
-//                    }
-//                    .padding(.horizontal)
-//                }
-//                .padding(.top, 16)
-//                .padding(.bottom, 7)
+ 
                  
                 ScrollView(.horizontal, showsIndicators: false) {
                             HStack(spacing: 12) {
