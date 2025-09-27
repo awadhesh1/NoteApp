@@ -54,6 +54,7 @@ struct ContentView: View {
 
                 // लॉगिन बटन
                         Button(action: {
+                            print("Hello Changes")
                             // Trigger navigation
                             navigateToCreateTask = true
                             print("Login tapped!")
@@ -75,9 +76,12 @@ struct ContentView: View {
                 
                 // नया अकाउंट बनाने या पासवर्ड भूल जाने का ऑप्शन
                 HStack {
+                    
                     Text("Don't have an account?")
                     NavigationLink("Sign Up") {
                         SignUpView()
+                        
+                      
                     }
                 }
                 .padding(.bottom, 20)
